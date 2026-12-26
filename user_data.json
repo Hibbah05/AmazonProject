@@ -1,0 +1,20 @@
+{
+    "test.user1@example.com": {
+        "name": "Test User One",
+        "phone": "03000000000",
+        "search_history": [
+            "camera",
+            "casio calculator",
+            "give me price of ikea milk frother",
+            "give me everything of charging cable"
+        ]
+    },
+    "test.user2@example.com": {
+        "name": "Test User Two",
+        "phone": "03000000001",
+        "search_history": [
+            "best reviewed product",
+            "recommend which product not to buy"
+        ]
+    }
+}
